@@ -1,0 +1,72 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="bg_iphone16promax2" x1="0" y1="0" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="screen_iphone16promax2" x1="-150" y1="-150" x2="150" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="bodySheen_iphone16promax2" x1="-80" y1="-150" x2="80" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="lens_iphone16promax2" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <filter id="blur_iphone16promax2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="shadow_iphone16promax2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="600" height="420" fill="url(#bg_iphone16promax2)"/>
+  <circle cx="490" cy="70" r="140" fill="#06B6D4" opacity="0.12" filter="url(#blur_iphone16promax2)"/>
+  <circle cx="110" cy="340" r="150" fill="#5E35F5" opacity="0.12" filter="url(#blur_iphone16promax2)"/>
+
+  <!-- Subtle Studio Grid Horizon -->
+  <ellipse cx="300" cy="378" rx="175" ry="16" fill="#0F172A" opacity="0.10" filter="url(#blur_iphone16promax2)"/>
+
+  <!-- Top Brand Pill & Spec Chip -->
+  <g transform="translate(24, 22)">
+    <rect width="108" height="28" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="54" y="18" text-anchor="middle" fill="#0F172A" font-family="Lexend, Segoe UI, sans-serif" font-weight="700" font-size="11" letter-spacing="0.8">APPLE</text>
+  </g>
+  <g transform="translate(456, 22)">
+    <rect width="120" height="28" rx="14" fill="#0F172A"/>
+    <text x="60" y="18" text-anchor="middle" fill="#38BDF8" font-family="Lexend, Segoe UI, sans-serif" font-weight="700" font-size="10.5">A18 Pro Â· 5G</text>
+  </g>
+
+  <!-- Main 3D-Lit Studio Device -->
+  <g filter="url(#shadow_iphone16promax2)">
+    
+        <g transform="translate(300, 215)">
+          <rect x="-82" y="-158" width="164" height="316" rx="30" fill="#44403C" stroke="#D6D3D1" stroke-width="4"/>
+          <rect x="-74" y="-150" width="148" height="300" rx="25" fill="url(#bodySheen_iphone16promax2)" opacity="0.55"/>
+          <!-- Camera Island -->
+          <rect x="-66" y="-140" width="76" height="78" rx="18" fill="#18181B" stroke="#D6D3D1" stroke-width="1.5" opacity="0.9"/>
+          <circle cx="-45" cy="-118" r="14" fill="#09090B" stroke="#D6D3D1" stroke-width="2.5"/>
+          <circle cx="-45" cy="-118" r="6" fill="url(#lens_iphone16promax2)"/>
+          <circle cx="-45" cy="-83" r="14" fill="#09090B" stroke="#D6D3D1" stroke-width="2.5"/>
+          <circle cx="-45" cy="-83" r="6" fill="url(#lens_iphone16promax2)"/>
+          <circle cx="-12" cy="-100" r="13" fill="#09090B" stroke="#D6D3D1" stroke-width="2.5"/>
+          <circle cx="-12" cy="-100" r="5.5" fill="url(#lens_iphone16promax2)"/>
+          <circle cx="-12" cy="-125" r="5" fill="#FEF08A"/>
+          <circle cx="-12" cy="-76" r="4" fill="#3F3F46"/>
+          <!-- MagSafe Ring -->
+          <circle cx="0" cy="18" r="38" fill="none" stroke="#D6D3D1" stroke-width="2" opacity="0.35"/>
+          <rect x="-3" y="64" width="6" height="18" rx="3" fill="#D6D3D1" opacity="0.35"/>
+        </g>
+  </g>
+
+  <!-- Subtle Model Watermark Caption -->
+  <text x="300" y="404" text-anchor="middle" fill="#64748B" font-family="Lexend, Segoe UI, sans-serif" font-weight="600" font-size="11" letter-spacing="0.4">iPhone 16 Pro Max Â· Titanium</text>
+</svg>

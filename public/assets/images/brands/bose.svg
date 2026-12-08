@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+    <rect x="2" y="6" width="196" height="48" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="28" cy="30" r="10" fill="#0F172A" opacity="0.12"/>
+    <circle cx="28" cy="30" r="4.5" fill="#0F172A"/>
+    <text x="112" y="35" text-anchor="middle" font-family="Lexend, Segoe UI, sans-serif" font-weight="800" font-size="13" letter-spacing="1" fill="#0F172A">BOSE CHÍNH HÃNG</text>
+  </svg>

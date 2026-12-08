@@ -1,0 +1,82 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="bg_oneplus135g1" x1="0" y1="0" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="screen_oneplus135g1" x1="-150" y1="-150" x2="150" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="bodySheen_oneplus135g1" x1="-80" y1="-150" x2="80" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="lens_oneplus135g1" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </radialGradient>
+    <filter id="blur_oneplus135g1" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="shadow_oneplus135g1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="600" height="420" fill="url(#bg_oneplus135g1)"/>
+  <circle cx="490" cy="70" r="140" fill="#06B6D4" opacity="0.12" filter="url(#blur_oneplus135g1)"/>
+  <circle cx="110" cy="340" r="150" fill="#5E35F5" opacity="0.12" filter="url(#blur_oneplus135g1)"/>
+
+  <!-- Subtle Studio Grid Horizon -->
+  <ellipse cx="300" cy="378" rx="175" ry="16" fill="#0F172A" opacity="0.10" filter="url(#blur_oneplus135g1)"/>
+
+  <!-- Top Brand Pill & Spec Chip -->
+  <g transform="translate(24, 22)">
+    <rect width="108" height="28" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="54" y="18" text-anchor="middle" fill="#0F172A" font-family="Lexend, Segoe UI, sans-serif" font-weight="700" font-size="11" letter-spacing="0.8">ONEPLUS</text>
+  </g>
+  <g transform="translate(456, 22)">
+    <rect width="120" height="28" rx="14" fill="#0F172A"/>
+    <text x="60" y="18" text-anchor="middle" fill="#38BDF8" font-family="Lexend, Segoe UI, sans-serif" font-weight="700" font-size="10.5">100W SuperVOOC</text>
+  </g>
+
+  <!-- Main 3D-Lit Studio Device -->
+  <g filter="url(#shadow_oneplus135g1)">
+    
+        <g transform="translate(300, 215) rotate(-7)">
+          <!-- Rear silhouette phone -->
+          <g transform="translate(-44, 6) rotate(-6)">
+            <rect x="-72" y="-148" width="144" height="296" rx="26" fill="#064E3B" stroke="#6EE7B7" stroke-width="3.5"/>
+            <rect x="-60" y="-136" width="64" height="66" rx="15" fill="#18181B" stroke="#6EE7B7" stroke-width="1.5"/>
+            <circle cx="-42" cy="-117" r="11" fill="#09090B" stroke="#6EE7B7" stroke-width="2"/>
+            <circle cx="-42" cy="-89" r="11" fill="#09090B" stroke="#6EE7B7" stroke-width="2"/>
+            <circle cx="-15" cy="-103" r="10" fill="#09090B" stroke="#6EE7B7" stroke-width="2"/>
+          </g>
+          <!-- Front OLED Hero Phone -->
+          <g transform="translate(36, -2) rotate(4)">
+            <rect x="-75" y="-152" width="150" height="304" rx="28" fill="#09090B" stroke="#6EE7B7" stroke-width="4"/>
+            <rect x="-69" y="-146" width="138" height="292" rx="23" fill="url(#screen_oneplus135g1)"/>
+            <!-- Glowing abstract OLED wave -->
+            <circle cx="20" cy="-35" r="68" fill="#06B6D4" opacity="0.42" filter="url(#blur_oneplus135g1)"/>
+            <circle cx="-25" cy="45" r="64" fill="#5E35F5" opacity="0.55" filter="url(#blur_oneplus135g1)"/>
+            <!-- Dynamic Island -->
+            <rect x="-22" y="-136" width="44" height="12" rx="6" fill="#050507"/>
+            <circle cx="12" cy="-130" r="2.5" fill="#1E3A8A"/>
+            <!-- Screen UI Lock Clock & Widgets -->
+            <text x="0" y="-82" text-anchor="middle" fill="#FFFFFF" font-family="Lexend, Segoe UI, sans-serif" font-weight="700" font-size="34" opacity="0.95">09:41</text>
+            <text x="0" y="-64" text-anchor="middle" fill="#E2E8F0" font-family="Lexend, Segoe UI, sans-serif" font-weight="500" font-size="9" opacity="0.8">120Hz LTPO ProMotion</text>
+            <rect x="-52" y="72" width="48" height="40" rx="10" fill="#FFFFFF" opacity="0.16"/>
+            <rect x="4" y="72" width="48" height="40" rx="10" fill="#FFFFFF" opacity="0.16"/>
+            <rect x="-26" y="135" width="52" height="3.5" rx="2" fill="#FFFFFF" opacity="0.75"/>
+          </g>
+        </g>
+  </g>
+
+  <!-- Subtle Model Watermark Caption -->
+  <text x="300" y="404" text-anchor="middle" fill="#64748B" font-family="Lexend, Segoe UI, sans-serif" font-weight="600" font-size="11" letter-spacing="0.4">OnePlus 13 5G Â· Hasselblad</text>
+</svg>

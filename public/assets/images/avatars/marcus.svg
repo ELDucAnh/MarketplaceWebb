@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+    <defs>
+      <linearGradient id="av_marcus" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#0284C7"/>
+        <stop offset="100%" stop-color="#10B981"/>
+      </linearGradient>
+    </defs>
+    <circle cx="48" cy="48" r="46" fill="url(#av_marcus)"/>
+    <circle cx="48" cy="36" r="15" fill="#FFFFFF" opacity="0.22"/>
+    <path d="M22 80 C22 64, 74 64, 74 80" fill="#FFFFFF" opacity="0.22"/>
+    <text x="48" y="56" text-anchor="middle" font-family="Lexend, Segoe UI, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">MJ</text>
+  </svg>

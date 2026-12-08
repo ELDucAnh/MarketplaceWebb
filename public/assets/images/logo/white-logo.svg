@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 48" fill="none">
+  <defs>
+    <linearGradient id="vmGradW" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#06D6E8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="12" fill="url(#vmGradW)"/>
+  <path d="M25.5 11L13.5 25.5H21.5L18.5 37L30.5 22.5H22.5L25.5 11Z" fill="#FFFFFF"/>
+  <text x="52" y="31" font-family="Lexend, system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-0.6" fill="#FFFFFF">Volt<tspan fill="#22D3EE">Market</tspan></text>
+  <circle cx="195" cy="15" r="3.5" fill="#22D3EE"/>
+</svg>
